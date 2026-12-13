@@ -109,6 +109,7 @@ This list focuses on practical **ChatGPT alternatives**, self-hostable AI, open 
 |---|---|---|---|---|
 | **LatentSync** | Lip sync for video | [![GitHub stars](https://img.shields.io/github/stars/bytedance/LatentSync?style=social)](https://github.com/bytedance/LatentSync) | [![License](https://img.shields.io/github/license/bytedance/LatentSync.svg)](https://github.com/bytedance/LatentSync) | Self-Hostable ✅ |
 | **MoneyPrinterPlus** | AI short video generation | [![GitHub stars](https://img.shields.io/github/stars/ddean2009/MoneyPrinterPlus?style=social)](https://github.com/ddean2009/MoneyPrinterPlus) | [![License](https://img.shields.io/github/license/ddean2009/MoneyPrinterPlus.svg)](https://github.com/ddean2009/MoneyPrinterPlus) | Self-Hostable ✅ |
+| **Hookcut** | Open-source MCP server that turns long videos into branded, captioned vertical shorts (alternative to Opus Clip) | [![GitHub stars](https://img.shields.io/github/stars/CancelYourSaas/hookcut-mcp?style=social)](https://github.com/CancelYourSaas/hookcut-mcp) | [![License](https://img.shields.io/github/license/CancelYourSaas/hookcut-mcp.svg)](https://github.com/CancelYourSaas/hookcut-mcp) | Self-Hostable ✅ |
 
 <a id="voice"></a>
 ## 🗣️ Voice & Audio
