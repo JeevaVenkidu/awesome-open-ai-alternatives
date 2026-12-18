@@ -2,6 +2,12 @@
 
 All notable changes to this curation are documented here.
 
+## [2026-12-18]
+
+### Added
+
+- Added Praxi-Bot to AI Agents & Multi-Agent Frameworks.
+
 ## [2026-08-01]
 
 ### Added
