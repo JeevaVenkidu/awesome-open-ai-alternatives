@@ -2,6 +2,12 @@
 
 All notable changes to this curation are documented here.
 
+## [2026-12-20]
+
+### Added
+
+- Added ai-panel to Observability & Monitoring.
+
 ## [2026-08-01]
 
 ### Added
