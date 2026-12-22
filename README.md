@@ -121,6 +121,7 @@ This list focuses on practical **ChatGPT alternatives**, self-hostable AI, open 
 | **MockingBird** | Five-second voice cloning | [![GitHub stars](https://img.shields.io/github/stars/babysor/MockingBird?style=social)](https://github.com/babysor/MockingBird) | [![License](https://img.shields.io/github/license/babysor/MockingBird.svg)](https://github.com/babysor/MockingBird) | Self-Hostable ✅ |
 | **Sesame CSM** | Conversational speech model | [![GitHub stars](https://img.shields.io/github/stars/SesameAILabs/csm?style=social)](https://github.com/SesameAILabs/csm) | [![License](https://img.shields.io/github/license/SesameAILabs/csm.svg)](https://github.com/SesameAILabs/csm) | Self-Hostable ✅ |
 | **VoiceStar** | Duration-controllable TTS | [![GitHub stars](https://img.shields.io/github/stars/jasonppy/VoiceStar?style=social)](https://github.com/jasonppy/VoiceStar) | [![License](https://img.shields.io/github/license/jasonppy/VoiceStar.svg)](https://github.com/jasonppy/VoiceStar) | Self-Hostable ✅ |
+| **FireVoice** | Desktop TTS, voice cloning and dictation | [![GitHub stars](https://img.shields.io/github/stars/fabwaseem/firevoice?style=social)](https://github.com/fabwaseem/firevoice) | [![License](https://img.shields.io/github/license/fabwaseem/firevoice.svg)](https://github.com/fabwaseem/firevoice/blob/main/LICENSE) | Self-Hostable ✅ |
 
 <a id="local"></a>
 ## 🏠 Local Deployment & Inference
