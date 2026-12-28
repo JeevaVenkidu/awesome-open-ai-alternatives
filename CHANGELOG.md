@@ -2,6 +2,12 @@
 
 All notable changes to this curation are documented here.
 
+## [2026-12-28]
+
+### Added
+
+- Added firm-bot to RAG & Document AI.
+
 ## [2026-08-01]
 
 ### Added
