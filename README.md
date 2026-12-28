@@ -90,6 +90,7 @@ This list focuses on practical **ChatGPT alternatives**, self-hostable AI, open 
 | **Quivr** | Opinionated RAG for applications | [![GitHub stars](https://img.shields.io/github/stars/QuivrHQ/quivr?style=social)](https://github.com/QuivrHQ/quivr) | Knowledge assistants | [![License](https://img.shields.io/github/license/QuivrHQ/quivr.svg)](https://github.com/QuivrHQ/quivr) |
 | **RAG Techniques** | Collection of advanced RAG methods | [![GitHub stars](https://img.shields.io/github/stars/NirDiamant/RAG_Techniques?style=social)](https://github.com/NirDiamant/RAG_Techniques) | Practical notebooks | [![License](https://img.shields.io/github/license/NirDiamant/RAG_Techniques.svg)](https://github.com/NirDiamant/RAG_Techniques) |
 | **light-ocr** | Offline OCR library and CLI for Node.js and C++ | [![GitHub stars](https://img.shields.io/github/stars/arcships/light-ocr?style=social)](https://github.com/arcships/light-ocr) | PP-OCRv6 via ONNX Runtime | [![License](https://img.shields.io/github/license/arcships/light-ocr.svg)](https://github.com/arcships/light-ocr) |
+| **firm-bot** | Self-hostable RAG chat that answers from a firm's own documents with mandatory citations | [![GitHub stars](https://img.shields.io/github/stars/Mine-FNL/firm-bot?style=social)](https://github.com/Mine-FNL/firm-bot) | Local models, citation guard | [![License](https://img.shields.io/github/license/Mine-FNL/firm-bot.svg)](https://github.com/Mine-FNL/firm-bot) |
 
 <a id="image"></a>
 ## 🎨 Image Generation
