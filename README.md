@@ -77,6 +77,7 @@ This list focuses on practical **ChatGPT alternatives**, self-hostable AI, open 
 | **Tabby** | Self-hosted AI coding assistant | [![GitHub stars](https://img.shields.io/github/stars/TabbyML/Tabby?style=social)](https://github.com/TabbyML/Tabby) | Private code completion | [![License](https://img.shields.io/github/license/TabbyML/Tabby.svg)](https://github.com/TabbyML/Tabby) |
 | **Codeium** | Free AI code completion | [![GitHub stars](https://img.shields.io/github/stars/Exafunction/codeium.vim?style=social)](https://github.com/Exafunction/codeium.vim) | Vim integration | [![License](https://img.shields.io/github/license/Exafunction/codeium.vim.svg)](https://github.com/Exafunction/codeium.vim); hosted service ⚠️ |
 | **Claude Code** | Agentic coding tool, included as a proprietary benchmark | [![GitHub stars](https://img.shields.io/github/stars/anthropics/claude-code?style=social)](https://github.com/anthropics/claude-code) | Terminal coding agent | Proprietary, API Only ⚠️ |
+| **[Alook](https://alook.ai/blog/t3-code-alternatives)** | Open-source multiplayer AI team chat connecting local Claude Code, Codex, OpenCode & Pi agents into shared team channels | [Apache-2.0](https://github.com/alookai/alook/blob/main/LICENSE) | Apache-2.0 | Apache-2.0 |
 
 <a id="rag"></a>
 ## 🔍 RAG & Document AI
