@@ -162,6 +162,7 @@ This list focuses on practical **ChatGPT alternatives**, self-hostable AI, open 
 | **Langfuse** | LLM engineering and tracing platform | [![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social)](https://github.com/langfuse/langfuse) | [![License](https://img.shields.io/github/license/langfuse/langfuse.svg)](https://github.com/langfuse/langfuse) | Self-Hostable ✅ |
 | **Phoenix** | AI observability and evaluation | [![GitHub stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social)](https://github.com/Arize-ai/phoenix) | [![License](https://img.shields.io/github/license/Arize-ai/phoenix.svg)](https://github.com/Arize-ai/phoenix) | Self-Hostable ✅ |
 | **Helicone** | Open-source LLM observability | [![GitHub stars](https://img.shields.io/github/stars/Helicone/helicone?style=social)](https://github.com/Helicone/helicone) | [![License](https://img.shields.io/github/license/Helicone/helicone.svg)](https://github.com/Helicone/helicone) | Self-Hostable ✅ |
+| **[NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi)** | Compare observations from corresponding steps across workflow runs | [![GitHub stars](https://img.shields.io/github/stars/neomundi-io/n8n-nodes-neomundi?style=social)](https://github.com/neomundi-io/n8n-nodes-neomundi) | MIT | Local n8n replay; hosted API for live measurements |
 
 <a id="quickstart"></a>
 ## ⚡ Quick Start Guides
