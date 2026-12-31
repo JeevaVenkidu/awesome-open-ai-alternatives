@@ -121,6 +121,7 @@ This list focuses on practical **ChatGPT alternatives**, self-hostable AI, open 
 | **MockingBird** | Five-second voice cloning | [![GitHub stars](https://img.shields.io/github/stars/babysor/MockingBird?style=social)](https://github.com/babysor/MockingBird) | [![License](https://img.shields.io/github/license/babysor/MockingBird.svg)](https://github.com/babysor/MockingBird) | Self-Hostable ✅ |
 | **Sesame CSM** | Conversational speech model | [![GitHub stars](https://img.shields.io/github/stars/SesameAILabs/csm?style=social)](https://github.com/SesameAILabs/csm) | [![License](https://img.shields.io/github/license/SesameAILabs/csm.svg)](https://github.com/SesameAILabs/csm) | Self-Hostable ✅ |
 | **VoiceStar** | Duration-controllable TTS | [![GitHub stars](https://img.shields.io/github/stars/jasonppy/VoiceStar?style=social)](https://github.com/jasonppy/VoiceStar) | [![License](https://img.shields.io/github/license/jasonppy/VoiceStar.svg)](https://github.com/jasonppy/VoiceStar) | Self-Hostable ✅ |
+| **AudioSmith** | Mac app for text-to-speech, voice cloning, dubbing, audiobooks and transcription, on Apple silicon | [![GitHub stars](https://img.shields.io/github/stars/hehehai/AudioSmith?style=social)](https://github.com/hehehai/AudioSmith) | [![License](https://img.shields.io/github/license/hehehai/AudioSmith.svg)](https://github.com/hehehai/AudioSmith) | Self-Hostable ✅ |
 
 <a id="local"></a>
 ## 🏠 Local Deployment & Inference
